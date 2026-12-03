@@ -1,0 +1,7 @@
+python-osc>=1.8
+numpy>=1.24
+sounddevice>=0.4.6
+vosk>=0.3.44
+pyglet>=2.0
+pyttsx3; sys_platform == "linux"
+matplotlib>=3.7
